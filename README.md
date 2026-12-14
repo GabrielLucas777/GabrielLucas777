@@ -1,10 +1,12 @@
 # Gabriel Santos
 
-Analista de Suporte TI em São Paulo. Atendo N1 presencial e remoto num parque de mais de 700 computadores, com média de 20 chamados por dia.
+### Desenvolvedor Python | Automação & RPA
 
-No dia a dia: Active Directory, Microsoft 365, Acronis, hardware e periféricos, redes e conectividade. Quando um problema se repete, automatizo com Python ou PowerShell em vez de resolver na mão de novo.
+Analista de Suporte TI em São Paulo. Atendo N1 presencial e remoto num parque de mais de 700 computadores, com média de 20 chamados por dia: Active Directory, Microsoft 365, Acronis, hardware e periféricos, redes e conectividade.
 
-Estudo Análise e Desenvolvimento de Sistemas na UNINTER (conclusão prevista em julho de 2027) e estou em transição para Segurança da Informação, com automação em Python como diferencial.
+Sou desenvolvedor Python focado em automação e RPA: crio robôs e scripts com Python, Playwright, Selenium e PowerShell para automatizar processos repetitivos, coleta de dados e rotinas operacionais. É essa frente que estou construindo como meu próximo passo profissional, junto com a transição para Segurança da Informação.
+
+Estudo Análise e Desenvolvimento de Sistemas na UNINTER, com conclusão prevista em julho de 2027.
 
 ## Ferramentas
 

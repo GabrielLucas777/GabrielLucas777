@@ -2,9 +2,7 @@
 
 ### Desenvolvedor Python | Automação & RPA
 
-Analista de Suporte TI em São Paulo. Atendo N1 presencial e remoto num parque de mais de 700 computadores, com média de 20 chamados por dia: Active Directory, Microsoft 365, Acronis, hardware e periféricos, redes e conectividade.
-
-Sou desenvolvedor Python focado em automação e RPA: crio robôs e scripts com Python, Playwright, Selenium e PowerShell para automatizar processos repetitivos, coleta de dados e rotinas operacionais. É essa frente que estou construindo como meu próximo passo profissional, junto com a transição para Segurança da Informação.
+Sou desenvolvedor Python focado em automação e RPA: crio robôs e scripts com Python, Playwright, Selenium e PowerShell para automatizar processos repetitivos, coleta de dados e rotinas operacionais.
 
 Estudo Análise e Desenvolvimento de Sistemas na UNINTER, com conclusão prevista em julho de 2027.
 
@@ -25,17 +23,9 @@ Estudo Análise e Desenvolvimento de Sistemas na UNINTER, com conclusão previst
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="50" alt="Linux" title="Linux" />
 </div>
 
-Active Directory · Microsoft 365 · Acronis · VS Code
-
 ## Projeto
 
 - [PC_cleaner](https://github.com/GabrielLucas777/PC_cleaner) — automação em Python para limpeza de arquivos temporários e otimização do PC.
-
-## Certificações
-
-- Fortinet NSE 1 Network Security Associate
-- Microsoft: Administrar Active Directory Domain Services
-- EF SET English B2
 
 ## Contato
 
